@@ -1,0 +1,36 @@
+# Build outputs
+Project_Code/Debug/
+Project_Code/Release/
+Project_Code/Appl/obj/
+Project_Code/Appl/lst/
+Project_Code/Appl/GenData/output/
+
+# IAR generated files
+*.dep
+*.ewt
+*.pbd
+*.pbd.browse
+*.pbi
+*.pbw
+*.browse
+*.map
+*.out
+*.sim
+*.lst
+*.r79
+*.d79
+*.s79
+*.a79
+*.hex
+*.bin
+*.elf
+
+# IDE and local machine metadata
+.settings/
+.metadata/
+Project_Code/settings/
+*.bak
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
