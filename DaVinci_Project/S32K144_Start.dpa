@@ -19,9 +19,9 @@
     </Environment>
     <Folders>
         <ECUC>.\Config\ECUC</ECUC>
-        <GenData>.\..\Project_Code\Appl\GenData</GenData>
-        <GenDataVtt>.\..\Project_Code\Appl\GenDataVtt</GenDataVtt>
-        <Source>.\..\Project_Code\Appl\Source</Source>
+        <GenData>.\..\DaVinci_Project\Appl\GenData</GenData>
+        <GenDataVtt>.\..\DaVinci_Project\Appl\GenDataVtt</GenDataVtt>
+        <Source>.\..\DaVinci_Project\Appl\Source</Source>
         <ServiceComponents>.\Config\ServiceComponents</ServiceComponents>
         <Logs>.\Log</Logs>
         <SIP>C:\SIP\CBD1800257_D01_S32K1xx</SIP>
@@ -164,10 +164,20 @@
                 <Setting Value="INTERNAL_GENERATION" Name="Order"/>
             </Settings>
             <Settings Name="com.vector.cfg.gui.core.generators.GeneratedModules">
+                <Setting Value="false" Name="Base"/>
+                <Setting Value="false" Name="Det"/>
+                <Setting Value="false" Name="Dio"/>
+                <Setting Value="false" Name="Mcu"/>
                 <Setting Value="false" Name="Os"/>
+                <Setting Value="false" Name="Port"/>
+                <Setting Value="false" Name="Spi"/>
+                <Setting Value="false" Name="vSet"/>
             </Settings>
             <Settings Name="com.vector.cfg.gui.core.generators.GenerationTarget">
                 <Setting Value="Real Target" Name="TargetType"/>
+            </Settings>
+            <Settings Name="com.vector.cfg.gui.core.generators.GeneratorsWithoutModuleDef">
+                <Setting Value="false" Name="/MICROSAR/McDataConv"/>
             </Settings>
         </Generators>
         <Misc>
@@ -258,7 +268,7 @@
                 </Settings>
             </Settings>
             <Settings Name="com.vector.cfg.gen.core.gencore.internal.aov.AutomaticOnDemandValidationConfigurationService">
-                <Setting Value="rO0ABXNyAGpjb20udmVjdG9yLmNmZy5nZW4uY29yZS5nZW5jb3JlLmludGVybmFsLmFvdi5BdXRv&#xA;bWF0aWNPbkRlbWFuZFZhbGlkYXRpb25Db25maWd1cmF0aW9uU2VydmljZSRQZXJzaXN0ZWREYXRh&#xA;pcjrmQ6cuakCAAJaAAlhY3RpdmF0ZWRMABJkZWFjdGl2YXRlZE1vZHVsZXN0ABZMamF2YS91dGls&#xA;L0NvbGxlY3Rpb247eHABc3IANmNvbS5nb29nbGUuY29tbW9uLmNvbGxlY3QuSW1tdXRhYmxlTGlz&#xA;dCRTZXJpYWxpemVkRm9ybQAAAAAAAAAAAgABWwAIZWxlbWVudHN0ABNbTGphdmEvbGFuZy9PYmpl&#xA;Y3Q7eHB1cgATW0xqYXZhLmxhbmcuT2JqZWN0O5DOWJ8QcylsAgAAeHAAAAAA" Name="Data"/>
+                <Setting Value="rO0ABXNyAGpjb20udmVjdG9yLmNmZy5nZW4uY29yZS5nZW5jb3JlLmludGVybmFsLmFvdi5BdXRv&#xA;bWF0aWNPbkRlbWFuZFZhbGlkYXRpb25Db25maWd1cmF0aW9uU2VydmljZSRQZXJzaXN0ZWREYXRh&#xA;pcjrmQ6cuakCAAJaAAlhY3RpdmF0ZWRMABJkZWFjdGl2YXRlZE1vZHVsZXN0ABZMamF2YS91dGls&#xA;L0NvbGxlY3Rpb247eHABc3IANmNvbS5nb29nbGUuY29tbW9uLmNvbGxlY3QuSW1tdXRhYmxlTGlz&#xA;dCRTZXJpYWxpemVkRm9ybQAAAAAAAAAAAgABWwAIZWxlbWVudHN0ABNbTGphdmEvbGFuZy9PYmpl&#xA;Y3Q7eHB1cgATW0xqYXZhLmxhbmcuT2JqZWN0O5DOWJ8QcylsAgAAeHAAAAAGc3IANWNvbS52ZWN0&#xA;b3IuY2ZnLm1vZGVsLmFjY2Vzcy5EZWZSZWYkU2VyaWFsaXphdGlvblByb3h5NnUB4bS2W7ACAAJM&#xA;AB5kZWZSZWZTdHJpbmdXaXRob3V0UGFja2FnZVBhcnR0ABJMamF2YS9sYW5nL1N0cmluZztMABlw&#xA;YWNrYWdlUGFydE9mRGVmUmVmU3RyaW5ncQB+AAl4cHQAA01jdXQAEC9UU19UNDBEMk0xMEkxUjBz&#xA;cQB+AAh0AANTcGlxAH4ADHNxAH4ACHQABEJhc2VxAH4ADHNxAH4ACHQABHZTZXR0AAkvTUlDUk9T&#xA;QVJzcQB+AAh0AANEaW9xAH4ADHNxAH4ACHQABFBvcnRxAH4ADA==" Name="Data"/>
             </Settings>
             <Settings Name="com.vector.cfg.gui.pse.pages.generators">
                 <Settings Name="BuildVipProject"/>

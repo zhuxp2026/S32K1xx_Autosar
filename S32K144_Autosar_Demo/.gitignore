@@ -1,0 +1,21 @@
+Debug/
+Release/
+settings/
+BuildLog.log
+
+*.dep
+*.ewt
+*.pbi
+*.pbd
+*.pbw
+*.browse
+*.lst
+*.map
+*.out
+*.sim
+*.dni
+*.wsdt
+
+Backup of *
+*.~*
+*.tmp

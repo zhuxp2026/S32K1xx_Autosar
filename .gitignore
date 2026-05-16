@@ -29,9 +29,20 @@ Project_Code/Appl/GenData/output/
 .settings/
 .metadata/
 Project_Code/settings/
+S32K144_Autosar_Demo/settings/
 *.bak
 Backup of *
 *.tmp
 *.log
 Thumbs.db
 Desktop.ini
+
+# DaVinci local/user/generated runtime files
+DaVinci_Project/Log/
+*.dcusr
+
+# CANoe/CANalyzer local configuration/cache files
+*.stcfg
+
+# DBC/CAN database sidecar temporary files
+*.ini
