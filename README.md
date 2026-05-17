@@ -15,7 +15,7 @@
 │   ├── Config/             # BSW 配置
 │   ├── Inputfiles/         # 输入文件（DBC 等）
 │   └── *.dpa               # DaVinci 工程文件
-└── Test/                   # 测试配置文件
+└── Test/                   # CANOE工程
     └── S32K_Demo_CAN_500K  # CAN 500K 波特率配置
 ```
 
@@ -24,7 +24,7 @@
 | 工具 | 说明 |
 |------|------|
 | **IDE** | IAR Embedded Workbench for ARM |
-| **AUTOSAR 配置** | Vector DaVinci Developer |
+| **AUTOSAR 配置** | Vector DaVinci |
 | **目标芯片** | NXP S32K144（ARM Cortex-M4F） |
 | **通信** | CAN 总线 |
 
@@ -34,18 +34,6 @@
 2. 选择 `Debug` 配置
 3. 执行 `Project -> Rebuild All` 编译
 4. 连接 S32K144 开发板，使用 `Download and Debug` 下载调试
-
-## CAN 通信调试断点
-
-调试 CAN 发送链路时，可参考以下断点位置：
-
-```
-Appl/Source/StartApplication.c  → StartApplication_SendData / SendCtrl
-BSW/Com/Com.c                   → Com_SendSignal / Com_MainFunctionTx
-BSW/CanIf/CanIf.c               → CanIf_Transmit
-BSW/Can/Can.c                   → Can_Write
-Appl/GenData/PduR_Lcfg.c        → PduR_ComTransmit
-```
 
 ## 许可证
 
