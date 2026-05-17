@@ -5,6 +5,9 @@ Project_Code/Appl/obj/
 Project_Code/Appl/lst/
 Project_Code/Appl/GenData/output/
 
+# Reference manual
+S32K144开发版资料/
+
 # IAR generated files
 *.dep
 *.ewt
